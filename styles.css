@@ -1,0 +1,71 @@
+body {
+ background-image: url("tlo99.png");
+ background-color: #cccccc;
+
+
+ color:white;
+ color: white;
+
+
+    text-shadow: 
+      -1px -1px 0 #000,  
+       1px -1px 0 #000,
+      -1px  1px 0 #000,
+       1px  1px 0 #000;
+    color: white;
+  
+  
+ font-size: large;
+ font-family: 'Archivo Black', sans-serif;
+
+}
+
+h1,h2,h3{
+
+    font-size: 230%;
+}
+
+p {
+    font-size: 100%;
+}
+
+a {
+    color: white
+}
+
+hr {
+    border: none;
+    height: 3px;
+    background: linear-gradient(to right, #ff8c00, #ffa500, #ff8c00);
+    margin: 40px auto;
+    width: 60%;
+    border-radius: 5px;
+    box-shadow: 0 0 8px rgba(255, 140, 0, 0.6);
+  }
+  
+  #musicBtn {
+    position: fixed;
+    bottom: 12px;
+    right: 12px;
+    padding: 8px 14px;
+    background: rgba(0,0,0,0.6);
+    color: #fff;
+    border-radius: 6px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    z-index: 9999;
+    transition: background 0.2s;
+  }
+  #musicBtn:hover {
+    background: rgba(0,0,0,0.8);
+  }
+
+  #bg-audio {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    left: -9999px;
+  }
+

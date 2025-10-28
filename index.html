@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Informacje o mnie</title>
+        <meta name="description" content="sybau">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="styles.css">
+        <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+    </head>
+    <body>
+  
+        <audio id="bg-audio" src="muzyka.mp3" loop preload="auto"></audio>
+        <button id="musicBtn">⏸️ Wyłącz muzykę</button>
+<script>
+
+
+
+    const audio = document.getElementById('bg-audio');
+    const btn = document.getElementById('musicBtn');
+  
+
+    audio.play().then(() => {
+      btn.textContent = '⏸️ Wyłącz muzykę';
+    }).catch(() => {
+      btn.textContent = '▶️ Włącz muzykę';
+    });
+  
+
+    btn.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play().then(() => {
+          btn.textContent = '⏸️ Wyłącz muzykę';
+        }).catch(e => console.error('Nie można odtworzyć:', e));
+      } else {
+        audio.pause();
+        btn.textContent = '▶️ Włącz muzykę';
+      }
+    });
+
+  </script>
+
+
+
+            <center>
+                <img src="napis8.png">
+
+                <hr>
+                <h1>Co potrafię?</h1>
+                <p>Jestem osobą, która potrafi skutecznie organizować czas i dbać o detale. Mam doświadczenie w pracy zespołowej, a także w rozwiązywaniu problemów w trudnych sytuacjach.</p>
+        
+                <p>Potrawię również programować coś tam w pythonie.</p>
+                 
+                
+                <p> Oprócz tego dobrze gram w siatkówke i dobrze pływam</p>
+                <hr>
+                <h1>Czego chce się nauczyć?</h1>
+
+                <p>Chce się nauczyć programować w C++ i stawiać serwery.</p>
+
+                <p>Z innej beczki niż informatyka chcę zrobić dobra formę fizyczną i poprawić swoje czasy na 50 i 100 metrów w pływaniu</p>
+                <hr>
+                <h1>Co chcę robić w przyszłości?</h1>
+
+                <p>Po szkole średniej chciałbym pójść na <a href="https://pl.wikipedia.org/wiki/Politechnika_Warszawska">Politehnikę Warszawską</a> na kierunek lotnictwo i kosmonautyka.</p>
+                
+                <p>Po studiach chciałnbym pracować jako inżyniej w dużej firmie lotniczej np. <a href="https://pl.wikipedia.org/wiki/Airbus">Airbus</a> lub <a href="https://pl.wikipedia.org/wiki/Boeing">Beoing</a>.</p>
+                <hr>
+            </center>
+
+
+    </body>
+</html>
